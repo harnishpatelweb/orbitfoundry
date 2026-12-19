@@ -344,7 +344,7 @@ mvn -version
 Clone the repository:
 
 ```bash
-git clone https://github.com/vidhipatel2327/orbitfoundry.git
+git clone https://github.com/harnishpatelweb/orbitfoundry.git
 ```
 
 Enter the project:
